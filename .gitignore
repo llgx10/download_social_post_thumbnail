@@ -1,0 +1,7 @@
+*.csv
+*.xlsx
+logs/
+thumbnails/
+UL_PH/
+*.jpg
+.env
